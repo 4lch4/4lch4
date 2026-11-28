@@ -39,17 +39,3 @@
   />
   <img src="https://github-readme-stats.vercel.app/api?username=4lch4&show_icons=true&show=reviews,prs_merged,prs_merged_percentage" />
 </picture> -->
-
-<!-- Most Used Languages -->
-<!-- <picture>
-  <source
-    srcset="https://stats.gh.4lch4.io/api/top-langs/?username=4lch4&theme=dark&layout=pie"
-    media="(prefers-color-scheme: dark)"
-  />
-  <source
-    srcset="https://stats.gh.4lch4.io/api/top-langs/?username=4lch4&show_icons=true&layout=pie"
-    media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-  />
-  <img src="https://stats.gh.4lch4.io/api/top-langs/?username=4lch4&show_icons=true&layout=pie" />
-</picture>
- -->
