@@ -13,8 +13,11 @@
     🌱&nbsp;&nbsp;I’m currently learning more about using AI with <a href="https://opencode.ai">OpenCode</a> and <a href="https://t3.codes">T3 Code</a>.
   </li>
   <li>
-    🤖&nbsp;&nbsp;I've started using a separate account for actions performed by my agents; <a href="https://github.com/4lch4-Agents">refer to it</a> for more information about how I use agents.
+    🤖&nbsp;&nbsp;I've started using a separate account for actions performed by my agents:
   </li>
+  <ul>
+    <li><a href="https://github.com/4lch4-Agents">Refer to it</a> for more information about how I use agents.</li>
+  </ul>
   <li>📫&nbsp;&nbsp;How to reach me:
   <ul>
     <li><em><a href="mailto:hey@4lch4.email">hey@4lch4.email</a></em></li>
